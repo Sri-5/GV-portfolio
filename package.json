@@ -1,0 +1,14 @@
+{
+  "name": "gajendra-varadhan-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio website for Gajendra Varadhan A. — Video Editor",
+  "scripts": {
+    "process-videos": "node scripts/process-videos.mjs",
+    "serve": "npx --yes serve . -l 4173"
+  },
+  "devDependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "ffprobe-static": "^3.1.0"
+  }
+}
